@@ -46,7 +46,7 @@ pip install mcp-web-auditor
 
 ### Manual Installation from Source
 ```bash
-git clone https://github.com
+git clone https://github.com/stickno/mcp-web-auditor.git
 cd mcp-web-auditor
 pip install -r requirements.txt
 ```
